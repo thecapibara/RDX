@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Цей репозиторій переїхав у монорепо [KFDX (KinoForge Digital Experience)](https://github.com/thecapibara/KFDX)!**
+> Активна розробка та нові релізи (`rdx-v*`) тепер у [`apps/rdx-desktop`](https://github.com/thecapibara/KFDX/tree/main/apps/rdx-desktop).
+> Завантажити найновіші збірки можна на **[KFDX Releases](https://github.com/thecapibara/KFDX/releases)**.
+
 # RDX. — Десктопний кінотеатр для HDRezka (Smart TV UX)
 
 <p align="center">

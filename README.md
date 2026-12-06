@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository has moved to the [KFDX (KinoForge Digital Experience)](https://github.com/thecapibara/KFDX) monorepo!**
+> Active development and new releases (`rdx-v*`) now live in [`apps/rdx-desktop`](https://github.com/thecapibara/KFDX/tree/main/apps/rdx-desktop).
+> Download the latest builds from **[KFDX Releases](https://github.com/thecapibara/KFDX/releases)**.
+
 # RDX. — HDRezka Desktop Cinema & Smart TV Client
 
 <p align="center">
